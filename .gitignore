@@ -1,3 +1,5 @@
+results/
+
 # History files
 .Rhistory
 .Rapp.history
@@ -41,7 +43,7 @@ vignettes/*.pdf
 .env
 
 # pkgdown site
-docs/
+# docs/   (pkgdown not used; docs/ holds the action plan and decisions record)
 
 # translation temp files
 po/*~
@@ -53,3 +55,16 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# DNAnexus inventory outputs (project metadata; keep out of the public repo)
+inventory/
+
+# Python
+__pycache__/
+*.pyc
+
+# Pipeline job logs and code bundles
+runs/
+
+# consortium LDAK executable (from Elham; not ours to publish)
+/ldak6.2.drm

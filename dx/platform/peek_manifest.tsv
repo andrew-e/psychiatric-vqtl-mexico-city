@@ -1,0 +1,33 @@
+# role	file-id	name   (project-JFxPgBj03PvZ43bpvyzY6Q8B; from inventory 20261207_152005)
+readme_imputation	file-G46kyXQ05vBqYkX6Kv9j7Y7p	imputation.v0.1.0.README.txt
+readme_relationships	file-FG4377j0jJ5GBvvb24y3QXJY	Relationships_README_v2.1.txt
+readme_primus	file-Fx4X0Y8084PZ09gvPjGv1jBb	PRIMUS_README_v1.1.txt
+baseline_csv	file-GV4X4Vj0gy50pGb6KXK144FX	MCPS BASELINE.csv
+resurvey_csv	file-J5174yj0gy5FYZV21bgk940Q	MCPS RESURVEY_v1.2.csv
+topmed_gt_pgen	file-G36QGkQ088Jg3PF3FJPY4gZ6	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.GT.pgen
+topmed_hds_pgen	file-G36fqX80y7K3BqqF3GPqPXZf	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.HDS.pgen
+topmed_bgen	file-G36G1VQ0b67BZ5PK4ZFQ4qF9	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.bgen
+topmed_gt_pvar	file-G36QGQ0088JXFkb205jVJVz4	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.GT.pvar
+topmed_gt_psam	file-G46kY3Q05vBvbg8q6J5357B6	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.GT.COLLAB.psam
+topmed_sample	file-G46kY3805vBvbg8q6J5357B4	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.COLLAB.sample
+topmed_snpstats	file-G36J5z00b679vbQgFfx5jZPj	MCPS_Freeze_150.GT_hg38.pVCF.rgcpid.QC2.TOPMED_dosages.snpstats.txt
+gsa_bim	file-G1BQfb80Jb5zB8YFJ4Z96KGv	MCPS_Freeze_150.GT_hg38.pVCF.bim
+gsa_fam	file-G1BQfb80Jb5VQq0FPgZxy5yx	MCPS_Freeze_150.GT_hg38.pVCF.fam
+gsa_vcf	file-G1BQfb80Jb5zg23K1f4qQ0j9	MCPS_Freeze_150.GT_hg38.pVCF.vcf.gz
+wes_genome_filtered	file-G0qVv9004BXPf7p7Fv5Jfg8J	MCPS_Freeze_150.NF.pVCF.genome.FILTERED.genome
+wes_genome_cleaned	file-G0qQg000j5826x5y1Gpb0QvG	MCPS_Freeze_150.NF.splitmulti.filtered_cleaned.genome.FILTERED.genome
+wes_genome_po	file-G0qVx9Q0Xgy9Q5091x9kYqV5	MCPS_Freeze_150.NF.pVCF.genome.FILTERED_parent-child_relationships.genome
+wes_genome_fs	file-G0qVx9Q0XgyK8YKpFqZ7Bq78	MCPS_Freeze_150.NF.pVCF.genome.FILTERED_full-sibling_relationships.genome
+wes_genome_2nd	file-G0qVx9Q0XgyGVz96Fqg2KZK7	MCPS_Freeze_150.NF.pVCF.genome.FILTERED_2nd-degree_relationships.genome
+wes_genome_3rd	file-G0qVx9Q0Xgy055990gKz3G16	MCPS_Freeze_150.NF.pVCF.genome.FILTERED_3rd-degree_relationships.genome
+wes_genome_dup	file-G0qVx9Q0Xgy6qBjY0fZpXJbb	MCPS_Freeze_150.NF.pVCF.genome.FILTERED_identical-samples_relationships.genome
+wes_unrel_2nd	file-G0qVvb80PYg7BGB6JQ6J8417	MCPS_Freeze_150.NF.pVCF.genome.FILTERED.genome.2nd_degree_unrelated
+wes_unrel_3rd	file-G0qVvb80PYg4g2GZ1Q2VBqXB	MCPS_Freeze_150.NF.pVCF.genome.FILTERED.genome.3rd_degree_unrelated
+wes_fam_a	file-G0qQg000j584Y3gB1xg3606B	MCPS_Freeze_150.NF.splitmulti.filtered.fam.FILTERED.fam
+wes_eigenvec	file-G0qPyYj01X5J9Pky1J4gfV37	MCPS_Freeze_150.NF.splitmulti.commonsnps.eigenvec
+wes_eigenval	file-G0qPyYj01X5315xz5gVBV9gq	MCPS_Freeze_150.NF.splitmulti.commonsnps.eigenval
+wes_ancestries	file-G0qPyYj01X540G6jG5byf4Qq	MCPS_Freeze_150.NF.splitmulti.commonsnps_samples_ancestries.txt
+wes_pca_bim	file-G0qPyYj01X5Gb34Z5fzZ0Fb8	MCPS_Freeze_150.NF.splitmulti.commonsnps.SNPs_used_for_PCA.bim
+wes_num_rels	file-G0qVv9004BX7Zbjk1Gf7P3J9	MCPS_Freeze_150.NF.pVCF.genome_num_of_rels.txt
+wes_gender	file-G196JgQ0B7Yz4QY3PVK3yP0F	MCPS_Freeze_150.gender.pVCF.updated.txt
+wes_missingness	file-G0zBv90034j9p317Fq8y3qpX	MCPS_Freeze_150.sampleMissingness.pVCF.tsv
